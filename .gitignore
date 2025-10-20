@@ -1,0 +1,13 @@
+.env
+node_modules
+api.rest
+docker-compose.yml
+Dockerfile
+nginc.conf
+client/.env
+client/node_modules
+
+server4/.env
+server4/node_modules
+node_modules
+server4/database/db.js
